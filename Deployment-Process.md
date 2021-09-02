@@ -14,6 +14,7 @@ In any case where it is not possible to do an automated migration via EF, the ta
 `ConnectionStrings__PIMS=Server=<PIMS_SERVER_NAME>,<PORT>;Database=<PIMS_DATABASE_NAME>;User Id=<PIMS_USERNAME>
 DB_PASSWORD=<PIMS_DB_PASSWORD>`
 3. Open a terminal within the root of the PSP repository. execute `make db-update`. This should execute the migration(s) against the database.
+4. Validate that the expected DB objects were created as a result of running the script (at least verify the tables exist).
 
 ### Run the Keycloak sync tool
 1. In order to complete this step, you must have the PSP repository checked out locally on your device. See the developer setup documentation for more details on this.
