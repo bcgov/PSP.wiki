@@ -63,8 +63,6 @@ Install the following applications.
 
     **/tools/keycloak/sync/.env** - `Auth__Keycloak__Secret={client secret}`
 
-    **/tools/import/.env** - `Auth__Keycloak__Secret={client secret}`
-
 6.  Setup your local development container environment. This will require installing `.NET Core CLI` and the `.NET Core EF CLI`.
 
     **Seed Data** You will need to request a JSON file that contains properties for the import to work. 
@@ -82,9 +80,6 @@ Install the following applications.
     dotnet ef database update
     cd ../../tools/keycloak/sync
     dotnet run
-    cd ../../import
-    dotnet run
-    cd ../../
     ```
 
 7.  Once running you can now start using the solution - [http://localhost:3000](http://localhost:3000)
