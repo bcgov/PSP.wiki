@@ -65,23 +65,6 @@ Install the following applications.
 
 6.  Setup your local development container environment. This will require installing `.NET Core CLI` and the `.NET Core EF CLI`.
 
-    **Seed Data** You will need to request a JSON file that contains properties for the import to work. 
-
-    ```bash
-    make setup
-    ```
-
-    Or if you want to do this manually.
-
-    ```bash
-    docker-compose build --no-cache
-    docker-compose up -d
-    cd ./backend/dal
-    dotnet ef database update
-    cd ../../tools/keycloak/sync
-    dotnet run
-    ```
-
 7.  Once running you can now start using the solution - [http://localhost:3000](http://localhost:3000)
 
     For git developer workflow instructions, see [GitHub Workflow](https://github.com/bcgov/PIMS/wiki/GitHub-Workflow).
@@ -93,30 +76,3 @@ To simplify development once the initial setup is complete, you can use the `mak
 ```bash
 make help
 ```
-
-| Command       | Description                                                         |
-| ------------- | ------------------------------------------------------------------- |
-| setup         | Setup local container environment, initialize keycloak and database |
-| build         | Builds the local containers                                         |
-| up            | Runs the local containers                                           |
-| stop          | Stops the local containers                                          |
-| down          | Stops the local containers and removes them                         |
-| restart       | Restart local docker environment                                    |
-| refresh       | Recreates local docker environment                                  |
-| clean         | Removes local containers, images, volumes, etc                      |
-| npm-clean     | Removes local containers, images, volumes for frontend              |
-| npm-refresh   | Cleans and rebuilds the frontend to handle npm changes              |
-| db-migrations | Display a list of the database migrations                           |
-| db-add        | Create and add a new database migration (n={migration})             |
-| db-update     | Update the database with the latest migration                       |
-| db-rollback   | Rollback the specified database migration (n={migration})           |
-| db-remove     | Remove the last database migration files                            |
-| db-clean      | Re-creates an empty docker database - ready for seeding             |
-| db-refresh    | Refreshes the docker database                                       |
-| db-drop       | Drop the database                                                   |
-| db-seed       | Imports a JSON file of properties into PIMS                         |
-| keycloak-sync | Syncs accounts with Keycloak and PIMS                               |
-| server-run    | Starts local server containers                                      |
-| client-test   | Runs the client tests in a container                                |
-| server-test   | Runs the server tests in a container                                |
-| convert       | Convert Excel files to JSON                                         |
