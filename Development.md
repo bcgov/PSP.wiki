@@ -63,7 +63,7 @@ Install the following applications.
 
     **/tools/keycloak/sync/.env** - `Auth__Keycloak__Secret={client secret}`
 
-6.  Setup your local development container environment. This will require installing `.NET Core CLI` and the `.NET Core EF CLI`.
+6.  Setup your local development container environment. This will require installing `.NET Core CLI`
 
 7.  Once running you can now start using the solution - [http://localhost:3000](http://localhost:3000)
 
