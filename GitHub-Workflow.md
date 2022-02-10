@@ -58,8 +58,8 @@ with the main repository. This will reduce merge problems.
 
 ```sh
 # While on your myfeature branch
-git fetch bcgov
-git rebase bcgov/dev
+git fetch upstream
+git rebase upstream/dev
 ```
 
 Please don't use **`git pull`** instead of the above **`fetch`** / **`rebase`**. `git pull` does a merge,
