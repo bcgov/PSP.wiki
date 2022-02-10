@@ -4,7 +4,7 @@ This document describes how to work with the GitHub repository. For full set up 
 
 ## 1 Fork in the cloud
 
-1. Visit [https://github.com/bcgov/PIMS](https://github.com/bcgov/PIMS)
+1. Visit [https://github.com/bcgov/PSP](https://github.com/bcgov/PSP)
 2. Click `Fork` button (top right) to establish a cloud-based fork.
 
 ## 2 Clone fork to local workstation
