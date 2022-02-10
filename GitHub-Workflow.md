@@ -19,7 +19,7 @@ cd PSP
 git remote add upstream https://github.com/bcgov/PSP.git
 
 # Never push to upstream master!
-git remote set-url --push bcgov no_push
+git remote set-url --push upstream no_push
 
 # Confirm that your remotes make sense:
 git remote -v
