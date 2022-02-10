@@ -12,11 +12,11 @@ This document describes how to work with the GitHub repository. For full set up 
 Create your clone:
 
 ```sh
-git clone https://github.com/[username]/PIMS.git
+git clone https://github.com/[username]/PSP.git
 
 cd PIMS
 
-git remote add bcgov https://github.com/bcgov/PIMS.git
+git remote add upstream https://github.com/bcgov/PSP.git
 
 # Never push to upstream master!
 git remote set-url --push bcgov no_push
@@ -25,9 +25,9 @@ git remote set-url --push bcgov no_push
 git remote -v
 
 # output should be something like:
-my-fork  https://github.com/[username]/PIMS.git (fetch)
-my-fork  https://github.com/[username]/PIMS.git (push)
-bcgov        https://github.com/bcgov/PIMS.git (fetch)
+my-fork  https://github.com/[username]/PSP.git (fetch)
+my-fork  https://github.com/[username]/PSP.git (push)
+bcgov        https://github.com/bcgov/PSP.git (fetch)
 bcgov        no_push (push)
 ```
 
@@ -38,9 +38,9 @@ bcgov        no_push (push)
 First, get your local branches up to date:
 
 ```sh
-git fetch bcgov
+git fetch upstream
 git checkout dev
-git rebase bcgov/dev
+git rebase upstream/dev
 ```
 
 Branch from it:
