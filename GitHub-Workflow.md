@@ -14,7 +14,7 @@ Create your clone:
 ```sh
 git clone https://github.com/[username]/PSP.git
 
-cd PIMS
+cd PSP
 
 git remote add upstream https://github.com/bcgov/PSP.git
 
