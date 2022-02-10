@@ -27,8 +27,8 @@ git remote -v
 # output should be something like:
 my-fork  https://github.com/[username]/PSP.git (fetch)
 my-fork  https://github.com/[username]/PSP.git (push)
-bcgov        https://github.com/bcgov/PSP.git (fetch)
-bcgov        no_push (push)
+upstream https://github.com/bcgov/PSP.git (fetch)
+upstream no_push (push)
 ```
 
 :zap: This will prevent accidentally pushing to the main repository.
