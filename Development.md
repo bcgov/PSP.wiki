@@ -18,6 +18,7 @@ Install the following applications.
 - [GitBash](https://git-scm.com/) (recommended to use git bash when running `make` commands).
 - [chocolately](https://docs.chocolatey.org/en-us/choco/setup).
 - **make** with command `choco install make`.  Tutorial [Here](https://stat545.com/make-windows.html) for installing **make** and updating your PATH.
+- dotnet cli and dotnet 6 sdk
 
 ### MacOS
 
