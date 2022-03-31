@@ -12,6 +12,7 @@ Install the following applications.
 - [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 - [Github Cli](https://github.com/cli/cli)
 - [SQLCMD](https://docs.microsoft.com/en-us/sql/tools/sqlcmd-utility?view=sql-server-ver15)
+- SSMS
 
 ### Windows
 
