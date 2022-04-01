@@ -99,7 +99,7 @@ In order to Seed the database with test data and PSP_PIMS_S23_00 is the targeted
   ```bash
   docker-compose up -d geoserver
   ```
-Note: Make sure API_URL=http://localhost:5000/ before running the solution in .env file in \frontend\.env 
+Note: Make sure API_URL=http://localhost:5000/  in \frontend\.env before running the solution. 
 
 7.  Once running you can now start using the solution - [http://localhost:3000](http://localhost:3000)
 
