@@ -78,6 +78,16 @@ Follow the below commands for container environment setup.
   ```
   ```bash
   ```
+  ```bash
+  ```
+  ```bash
+  ```
+  ```bash
+  ```
+  ```bash
+  ```
+  ```bash
+  ```
 7.  Once running you can now start using the solution - [http://localhost:3000](http://localhost:3000)
 
     For git developer workflow instructions, see [GitHub Workflow](https://github.com/bcgov/PIMS/wiki/GitHub-Workflow).
