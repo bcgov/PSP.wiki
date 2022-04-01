@@ -73,20 +73,31 @@ Follow the below commands for container environment setup.
   docker logs psp-keycloak
   ```
   ```bash
+  make start up
+  ```
+In order to show the running containers
+  ```bash
+  docker ps
   ```
   ```bash
+  docker-compose up database
   ```
   ```bash
+  docker-compose up -d database
+  ```
+In order to start the MS SQL Server and to run the scripts . 
+  ```bash
+  docker logs psp-db
+  ```
+In order to Seed the database with test data and PSP_PIMS_S23_00 is the targeted sprint.
+  ```bash
+  make db-seed n=PSP_PIMS_S23_00
   ```
   ```bash
+  docker logs psp-db
   ```
   ```bash
-  ```
-  ```bash
-  ```
-  ```bash
-  ```
-  ```bash
+  docker-compose up -d geoserver
   ```
 7.  Once running you can now start using the solution - [http://localhost:3000](http://localhost:3000)
 
