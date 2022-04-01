@@ -70,6 +70,7 @@ Install the following applications.
 Follow the below commands for container environment setup.
 
    ```bash
+  docker logs psp-keycloak
   ```
   ```bash
   ```
