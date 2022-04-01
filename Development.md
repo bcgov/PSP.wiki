@@ -66,11 +66,16 @@ Install the following applications.
 
     **/tools/keycloak/sync/.env** - `Auth__Keycloak__Secret={client secret}`
 
-6.  Setup your local development container environment. This will require installing `.NET Core CLI`
+6.  Setup your local development container environment. This will require installing `.NET Core CLI` .
 Follow the below commands for container environment setup.
 
    ```bash
-   docker-compose up -d keycloak
+  ```
+  ```bash
+  ```
+  ```bash
+  ```
+  ```bash
   ```
 7.  Once running you can now start using the solution - [http://localhost:3000](http://localhost:3000)
 
