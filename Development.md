@@ -50,6 +50,7 @@ Manually copy secrets into your /source/backend/api .env file as per https://con
 
     - General > "Use WSL 2 based engine": needs to be unchecked
     - Resources > File Sharing: add /path/to/PIMS, click "Apply & Restart" 
+    - Recommend setting a .wslconfig in your users folder to limit docker ram usage (recommend at least 8gb of ram, or 10gb for faster map loading)
 
 5.  Setup your local development container environment. This will require installing `.NET Core CLI` .
 Follow the below commands for container environment setup.
@@ -71,9 +72,9 @@ In order to start the MS SQL Server and to run the scripts .
   ```bash
   docker logs psp-db
   ```
-In order to Seed the database with test data and PSP_PIMS_S23_00 is the targeted sprint.
+In order to Seed the database with test data run
   ```bash
-  make db-seed n=PSP_PIMS_S23_00
+  make db-seed
   ```
   ```bash
   docker logs psp-db
@@ -81,16 +82,18 @@ In order to Seed the database with test data and PSP_PIMS_S23_00 is the targeted
   ```bash
   docker-compose up -d geoserver
   ```
+  ```bash
+  cd tools/mayan-edms
+  docker-compose --profile all up -d
+  ```
 Note: Make sure API_URL=http://localhost:5000/  found in `/frontend/.env` before running the solution. 
 
 7.  Once running you can now start using the solution - [http://localhost:3000](http://localhost:3000)
 
     For git developer workflow instructions, see [GitHub Workflow](https://github.com/bcgov/PIMS/wiki/GitHub-Workflow).
 
-## Make Scripts
 
-To simplify development once the initial setup is complete, you can use the `make` commands. 
+8.  required make commands to start developing (assuming above steps already completed:
+    make keycloak-sync
 
-```bash
-make help
-```
+9. The majority of the team does not use the frontend or backend docker containers for day-to-day development. Preferring to use node and dotnet to run the frontend and backend directly. To do this, manually stop the containers for the backend and frontend.
