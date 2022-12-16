@@ -44,34 +44,16 @@ Install the following applications.
     ./scripts/gen-env-files.sh
     ```
 
+Manually copy secrets into your /source/backend/api .env file as per https://confluence.th.gov.bc.ca/display/PIMS/Development+secrets
+
 4.  Configure **Docker Desktop**
 
     - General > "Use WSL 2 based engine": needs to be unchecked
     - Resources > File Sharing: add /path/to/PIMS, click "Apply & Restart" 
 
-5.  Configure Keycloak. This requires logging into Keycloak and updating your `.env` files with the correct client secret.
-
-    ```bash
-    docker-compose up -d keycloak
-    ```
-
-    Login to the Keycloak Administration Console with your username and password (found in `/auth/keycloak/.env`).
-    It can take a moment for it to connect, it may not load right away.
-
-    [http://localhost:8080](http://localhost:8080)
-
-    In Keycloak: Configure > Clients > **pims-service-account**, copy Credentials > **Secret** and update all your `.env` files with the client secret.
-
-    **/backend/api/.env** - `Keycloak__ServiceAccount__Secret={client secret}`
-
-    **/tools/keycloak/sync/.env** - `Auth__Keycloak__Secret={client secret}`
-
-6.  Setup your local development container environment. This will require installing `.NET Core CLI` .
+5.  Setup your local development container environment. This will require installing `.NET Core CLI` .
 Follow the below commands for container environment setup.
 
-   ```bash
-  docker logs psp-keycloak
-  ```
   ```bash
   make start up
   ```
