@@ -21,11 +21,7 @@ Install the following applications.
 - **make** with command `choco install make`.  Tutorial [Here](https://stat545.com/make-windows.html) for installing **make** and updating your PATH.
 - dotnet cli and dotnet 6 sdk
 - npm (nvm recommended)
-
-### MacOS
-
-- [Homebrew](https://brew.sh/)
-- **coreutils** with command `brew install coreutils`. 
+- github cli
 
 ## Initial Setup
 
