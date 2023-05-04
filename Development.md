@@ -92,4 +92,4 @@ Note: Make sure API_URL=http://localhost:5000/  found in `/frontend/.env` before
 8.  required make commands to start developing (assuming above steps already completed:
     make keycloak-sync
 
-9. The majority of the team does not use the frontend or backend docker containers for day-to-day development. Preferring to use node and dotnet to run the frontend and backend directly. To do this, manually stop the containers for the backend and frontend.
+9. **The majority of the team does not use the frontend or backend docker containers for day-to-day development. Preferring to use node and dotnet to run the frontend and backend directly. To do this, manually stop the containers for the backend and frontend. Next, manually start the frontend in your preferred development tool for React by running npm start, and then run the backend in your preferred development tool for .Net Core .**
