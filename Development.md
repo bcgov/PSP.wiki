@@ -93,3 +93,10 @@ Note: Make sure API_URL=http://localhost:5000/  found in `/frontend/.env` before
     make keycloak-sync
 
 9. **The majority of the team does not use the frontend or backend docker containers for day-to-day development. Preferring to use node and dotnet to run the frontend and backend directly. To do this, manually stop the containers for the backend and frontend. Next, manually start the frontend in your preferred development tool for React by running npm start, and then run the backend in your preferred development tool for .Net Core .**
+
+## Recommended vscode extensions
+While there is no set list of "required" vscode extensions, the following are used by many team members and are helpful
+1. GitLens
+2. Jest/Jest runner + coverage gutters
+3. ESLint
+4. Prettier
