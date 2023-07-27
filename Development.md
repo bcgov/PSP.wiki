@@ -25,12 +25,12 @@ Install the following applications.
 
 ## Initial Setup
 
-1.  Create a fork of the repository [https://github.com/bcgov/pims](https://github.com/bcgov/pims).
+1.  Create a fork of the repository [https://github.com/bcgov/psp](https://github.com/bcgov/psp).
 
 2.  Clone the forked branch you want work on. If using Docker, ensure you are using a local (not network) drive.
 
     ```bash
-    git clone https://github.com/[username]/bcgov/pims
+    git clone https://github.com/[username]/bcgov/psp
     ```
 
 3.  Generate the `.env` files required to run the solution. You will be prompted for usernames, pick ones of your choosing. 
@@ -86,7 +86,7 @@ Note: Make sure API_URL=http://localhost:5000/  found in `/frontend/.env` before
 
 7.  Once running you can now start using the solution - [http://localhost:3000](http://localhost:3000)
 
-    For git developer workflow instructions, see [GitHub Workflow](https://github.com/bcgov/PIMS/wiki/GitHub-Workflow).
+    For git developer workflow instructions, see [GitHub Workflow](https://github.com/bcgov/PSP/wiki/GitHub-Workflow).
 
 
 8.  required make commands to start developing (assuming above steps already completed:
