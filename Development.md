@@ -37,7 +37,7 @@ Install the following applications.
     After generating the files, you may edit the randomly generated password (it's used in multiple `.env` files).
 
     ```bash
-    ./scripts/gen-env-files.sh
+    make env
     ```
 
 Manually copy secrets into your /source/backend/api .env file as per https://confluence.th.gov.bc.ca/display/PIMS/Development+secrets
