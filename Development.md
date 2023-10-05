@@ -52,7 +52,7 @@ Manually copy secrets into your /source/backend/api .env file as per https://con
 Follow the below commands for container environment setup.
 
   ```bash
-  make start up
+  make up
   ```
 In order to show the running containers
   ```bash
